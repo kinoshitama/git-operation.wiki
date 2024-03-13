@@ -14,7 +14,7 @@
 - SSHの作成
   - ssh-keygen -t rsa -b 4096 [上記任意のメールアドレス]
     - ※パスワードを聞かれるが設定したら面倒なので、空リターンで
-    - Windowsの場合は、以下に公開鍵と秘密鍵ができているはず
+    - Windowsの場合は、以下に公開鍵と秘密鍵ができている
       - C:\Users\自分のユーザ\.ssh
         - id_rsa
         - id_rsa.pub
@@ -43,6 +43,6 @@ email=test@test.co.jp
 - cd C:\gittest
 - cloneコマンド実施
   - `git clone XXXXXXXXXXX`
-- clone したフォルダに移動すれば、git コマンドが使えるはず
+- clone したフォルダに移動すれば、git コマンドが使える
 
 
