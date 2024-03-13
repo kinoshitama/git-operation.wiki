@@ -39,6 +39,7 @@ name=test_taro
 email=test@test.co.jp
 ```
 
+
 ### git clone
 - cd C:\gittest
 - cloneコマンド実施
